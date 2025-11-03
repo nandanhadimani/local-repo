@@ -1,0 +1,9 @@
+from src import spirit_festival
+
+matrix = [(0, 1), (0, 2), (1, 3), (1, 4), (2, 5), (2, 6)]
+n = 7
+site_guardians = [10, 20, 15, 25, 30, 18, 22]
+m = 3
+
+result = spirit_festival.spirit_festival(matrix, n, site_guardians, m)
+print(result)
